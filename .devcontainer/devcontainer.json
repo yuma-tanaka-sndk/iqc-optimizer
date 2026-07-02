@@ -1,0 +1,35 @@
+{
+  "name": "Claude Vortex",
+  "image": "artifactory.sandisk.com:6575/gst-agenticai-bootcamp/vortex-claude:latest",
+  "runArgs": [
+    "--init",
+    "--security-opt",
+    "seccomp=${localWorkspaceFolder}/.devcontainer/seccomp-claude.json",
+    "--pull=always"
+  ],
+  "remoteUser": "claude",
+  "remoteEnv": {
+    "ANTHROPIC_BASE_URL": "https://ai-jv.vortex.sandisk.com",
+    "ANTHROPIC_AUTH_TOKEN": "KvVxZd0Zt/WLQQWuFbaHU7SqgvJZ",
+    "ANTHROPIC_CUSTOM_HEADERS": "x-portkey-api-key: KvVxZd0Zt/WLQQWuFbaHU7SqgvJZ\nx-portkey-provider: @anthropic-eastus2",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "@anthropic-eastus2/claude-sonnet-4-6",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "@anthropic-eastus2/claude-haiku-4-5-20251001",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "@anthropic-eastus2/claude-opus-4-6",
+    "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS": "1"
+  },
+  "initializeCommand": "powershell -ExecutionPolicy Bypass -File .devcontainer/setup-claude.ps1",
+  "mounts": [
+    "source=${localEnv:USERPROFILE}/.claude.json,target=/home/claude/.claude.json,type=bind",
+    "source=${localEnv:USERPROFILE}/.claude/history.jsonl,target=/home/claude/.claude/history.jsonl,type=bind",
+    "source=${localEnv:USERPROFILE}/.claude/skills,target=/home/claude/.claude/skills,type=bind",
+    "source=${localEnv:USERPROFILE}/.claude/plugins,target=/home/claude/.claude/plugins,type=bind",
+    "source=${localEnv:USERPROFILE}/.claude/sessions,target=/home/claude/.claude/sessions,type=bind",
+    "source=${localEnv:USERPROFILE}/.claude/projects,target=/home/claude/.claude/projects,type=bind"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.remote-containers", "anthropic.claude-code"]
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/install-extensions.sh"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "basic_recommendation",
+    "prompt": "Recommend 10 new CDSEM measurement positions",
+    "expected_behavior": "Loads default DS and CDSEM data, runs optimization with default parameters, outputs ranked CSV with 10 positions"
+  },
+  {
+    "name": "category_filter",
+    "prompt": "Find 5 positions focusing on Leakage and ShortFail failures",
+    "expected_behavior": "Filters failure analysis to Leakage and ShortFail categories only, recommends 5 positions with high rates in those categories"
+  },
+  {
+    "name": "edge_exclusion",
+    "prompt": "Recommend positions excluding edge die with failure rate above 20%",
+    "expected_behavior": "Excludes positions at grid boundaries, uses 0.20 minimum failure rate threshold"
+  }
+]

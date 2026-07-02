@@ -1,0 +1,4 @@
+# No external dependencies required - uses Python stdlib only
+# Optional: pandas and numpy for faster processing on large datasets
+# pandas>=2.0.0
+# numpy>=1.24.0

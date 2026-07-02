@@ -1,0 +1,37 @@
+{
+    "defaultAction": "SCMP_ACT_ALLOW",
+    "syscalls": [
+        {
+            "names": [
+                "kexec_load",
+                "kexec_file_load",
+                "create_module",
+                "init_module",
+                "finit_module",
+                "delete_module",
+                "get_kernel_syms",
+                "query_module",
+                "reboot",
+                "nfsservctl",
+                "_sysctl",
+                "afs_syscall",
+                "tuxcall",
+                "security",
+                "mbind",
+                "migrate_pages",
+                "move_pages",
+                "set_mempolicy",
+                "add_key",
+                "request_key",
+                "keyctl",
+                "acct",
+                "settimeofday",
+                "stime",
+                "bdflush",
+                "sysfs"
+            ],
+            "action": "SCMP_ACT_ERRNO",
+            "errnoRet": 1
+        }
+    ]
+}

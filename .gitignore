@@ -1,0 +1,352 @@
+# ============================================================
+# OS & System
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ============================================================
+# Editors & IDEs
+# ============================================================
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+*.orig
+.project
+.classpath
+.settings/
+*.sublime-workspace
+*.sublime-project
+nbproject/
+
+# ============================================================
+# Claude Code / Agentic Harness
+# ============================================================
+.claude/worktrees/
+.claude/debug/
+.claude/scheduled_tasks.json
+.claude/settings.local.json
+# Keep: .claude/settings.json, .claude/skills/, CLAUDE.md
+
+# ============================================================
+# AI Coding Assistants
+# ============================================================
+# Cursor
+.cursor/
+.cursorignore
+# Aider
+.aider/
+.aider.chat.history.md
+.aider.input.history
+# Copilot / other assistants
+.github/copilot-instructions.md
+# Windsurf
+.windsurfrules
+# Cline / Roo
+.cline/
+.roo/
+
+# ============================================================
+# Agent Memory & State
+# ============================================================
+.agent_memory/
+agent_memory/
+agent_state/
+.agent_state/
+memory_store/
+.memory/
+agent_outputs/
+agent_logs/
+.task_state/
+task_outputs/
+
+# ============================================================
+# LLM / AI Framework Caches
+# ============================================================
+# LangChain
+.langchain/
+langchain_cache/
+# LlamaIndex
+storage/
+.llama_index/
+llama_index_cache/
+# LangGraph
+.langgraph_data/
+langgraph.db
+# CrewAI
+.crewai/
+# AutoGen
+autogen_cache/
+.autogen/
+# OpenAI / Anthropic response caches
+.cache/openai/
+.cache/anthropic/
+response_cache/
+llm_cache/
+.llm_cache/
+prompt_cache/
+
+# ============================================================
+# Vector Databases & Embeddings
+# ============================================================
+chroma/
+.chroma/
+chromadb/
+faiss_index/
+.faiss/
+qdrant_storage/
+.qdrant/
+pinecone_cache/
+weaviate_data/
+milvus_data/
+embeddings_cache/
+.embeddings/
+vector_store/
+.vector_store/
+
+# ============================================================
+# Model Weights & Large Artifacts
+# ============================================================
+*.ckpt
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.bin
+*.safetensors
+*.gguf
+*.ggml
+*.onnx
+*.h5
+*.hdf5
+models/
+.models/
+checkpoints/
+weights/
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.env/
+pip-wheel-metadata/
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.nox/
+.tox/
+.pdm.toml
+__pypackages__/
+celerybeat-schedule
+celerybeat.pid
+.spyderproject.bak
+.ropeproject
+site/
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ============================================================
+# Node / JavaScript / TypeScript
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.npm/
+.yarn/
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+.next/
+.nuxt/
+.output/
+.nitro/
+dist/
+.cache/
+.parcel-cache/
+.turbo/
+.vercel/
+.netlify/
+.serverless/
+*.tsbuildinfo
+lerna-debug.log*
+
+# ============================================================
+# Rust
+# ============================================================
+target/
+Cargo.lock
+*.rlib
+
+# ============================================================
+# Go
+# ============================================================
+/vendor/
+*.exe
+*.exe~
+*.test
+
+# ============================================================
+# Java / JVM
+# ============================================================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+build/
+out/
+
+# ============================================================
+# Docker & Containers
+# ============================================================
+.docker/
+docker-compose.override.yml
+*.dockerignore
+
+# ============================================================
+# Databases & Persistent Stores
+# ============================================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.mdb
+*.ldb
+data/
+.data/
+db_data/
+postgres_data/
+redis_data/
+mongo_data/
+
+# ============================================================
+# Secrets & Credentials
+# ============================================================
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+secrets/
+.secrets/
+credentials.json
+service_account.json
+*_credentials.json
+*_secret.json
+auth.json
+.netrc
+.aws/
+.gcp/
+.azure/
+kubeconfig
+*.kubeconfig
+
+# ============================================================
+# Logs & Telemetry
+# ============================================================
+*.log
+logs/
+log/
+*.log.*
+npm-debug.log
+*.out
+*.err
+telemetry/
+traces/
+metrics/
+
+# ============================================================
+# Temporary & Scratch Files
+# ============================================================
+tmp/
+temp/
+.tmp/
+.temp/
+scratch/
+.scratch/
+playground/
+sandbox/
+*.bak
+*.backup
+*.tmp
+*.temp
+*.draft
+
+# ============================================================
+# CI/CD & Infrastructure
+# ============================================================
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.vagrant/
+*.tfplan
+
+# ============================================================
+# Miscellaneous Generated Artifacts
+# ============================================================
+.nyc_output/
+junit.xml
+test-results/
+test-reports/
+coverage/
+.scannerwork/
+storybook-static/
+.docusaurus/
+
+# SNDK Marketplace
+.claude/skills/bigquery/
+.github/prompts/bigquery*.prompt.md
+.claude/skills/galaxy/
+.claude/skills/redshift/
+.claude/agents/data-fetch.agent.md
+.github/prompts/data-fetch-agent*.prompt.md
+.github/agents/data-fetch-agent*.agent.md
+*.csv
+output/
